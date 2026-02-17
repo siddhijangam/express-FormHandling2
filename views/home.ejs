@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Management System</title>
+
+    <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>🛍 Product Management System</h1>
+        <p>Add Complete Product Information</p>
+    </div>
+
+    <form action="/saveform" method="POST">
+
+        <!-- 1 -->
+        <div class="form-group">
+            <label>Product Name</label>
+            <input type="text" name="p_name" required>
+        </div>
+
+        <!-- 2 -->
+        <div class="form-group">
+            <label>Product Code</label>
+            <input type="text" name="p_code" required>
+        </div>
+
+        <!-- 3 -->
+        <div class="form-group">
+            <label>Category</label>
+            <select name="p_category" required>
+                <option value="">Select Category</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Clothing">Clothing</option>
+                <option value="Furniture">Furniture</option>
+                <option value="Books">Books</option>
+            </select>
+        </div>
+
+        <!-- 4 -->
+        <div class="form-group">
+            <label>Brand</label>
+            <input type="text" name="p_brand">
+        </div>
+
+        <!-- 5 -->
+        <div class="form-group">
+            <label>Price</label>
+            <input type="number" name="p_price" step="0.01" required>
+        </div>
+
+        <!-- 6 -->
+        <div class="form-group">
+            <label>Discount (%)</label>
+            <input type="number" name="p_dis">
+        </div>
+
+        <!-- 7 -->
+        <div class="form-group">
+            <label>Stock Quantity</label>
+            <input type="number" name="p_stock_qual" required>
+        </div>
+
+        <!-- 8 -->
+        <div class="form-group">
+            <label>SKU</label>
+            <input type="text" name="p_sku">
+        </div>
+
+        <!-- 9 -->
+        <div class="form-group">
+            <label>Weight (kg)</label>
+            <input type="number" name="p_weight" step="0.01">
+        </div>
+
+        <!-- 10 -->
+        <div class="form-group">
+            <label>Color</label>
+            <input type="text" name="p_color">
+        </div>
+
+        <!-- 11 -->
+        <div class="form-group">
+            <label>Size</label>
+            <input type="text" name="p_size">
+        </div>
+
+        <!-- 12 -->
+        <div class="form-group">
+            <label>Material</label>
+            <input type="text" name="p_material">
+        </div>
+
+        <!-- 13 -->
+        <div class="form-group">
+            <label>Supplier Name</label>
+            <input type="text" name="p_sup_name">
+        </div>
+
+        <!-- 14 -->
+        <div class="form-group">
+            <label>Manufacturing Date</label>
+            <input type="date" name="p_man_date">
+        </div>
+
+        <!-- 15 -->
+        <div class="form-group full-width">
+            <label>Product Description</label>
+            <textarea name="p_description"></textarea>
+        </div>
+
+        <button type="submit" class="btn">Submit Product</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
